@@ -114,11 +114,15 @@
   },
   "overrides": {
     "next": "^16.4.6",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.1",
     "re2js": "^2.10.0",
     "sharp": "^0.35.5",
     "source-map-js": "^1.2.2",
     "@grpc/grpc-js": "^1.14.7",
-    "minimatch": "^11.0.9"
+    "minimatch": "^11.0.12",
+    "websocket-driver": "^0.8.3",
+    "cross-spawn": "^7.1.2",
+    "glob": "^15.0.3",
+    "ws": "^8.23.2"
   }
 }
